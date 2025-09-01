@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murita Crepes - Maniskan Bahagiamu</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+        :root {
+            --primary-color: #f75c03; /* Oranye khas crepes */
+            --secondary-color: #fff8e1; /* Warna krem lembut */
+            --text-color: #333;
+            --button-hover: #e05202;
+            --whatsapp-color: #25D366;
+            --whatsapp-hover: #128C7E;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--secondary-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+            box-sizing: border-box; /* Agar padding tidak menyebabkan overflow */
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .header {
+            margin-bottom: 25px;
+        }
+
+        .logo-img {
+            max-width: 150px; /* Sesuaikan ukuran logo */
+            height: auto;
+            margin-bottom: 15px;
+            border-radius: 10px; /* Opsional: sedikit radius pada logo */
+        }
+
+        .logo-text { /* Jika ingin tetap menampilkan teks logo */
+            font-size: 2em; /* Lebih kecil karena ada gambar */
+            font-weight: 700;
+            color: var(--primary-color);
+            margin-top: 10px;
+        }
+
+        .tagline {
+            font-size: 1.1em;
+            color: #777;
+            margin-top: 5px;
+        }
+
+        .info-card {
+            background-color: #fff3e0;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .info-card h2 {
+            margin-top: 0;
+            color: var(--primary-color);
+            font-size: 1.4em;
+        }
+        
+        .info-card p {
+            margin: 5px 0;
+            font-size: 0.95em;
+        }
+
+        .info-card p strong {
+            color: var(--primary-color);
+        }
+
+        .button-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: block;
+            padding: 12px;
+            background-color: var(--primary-color);
+            color: #fff;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn:hover {
+            background-color: var(--button-hover);
+        }
+        
+        .btn-wa {
+            background-color: var(--whatsapp-color);
+        }
+
+        .btn-wa:hover {
+            background-color: var(--whatsapp-hover);
+        }
+
+        .btn-menu {
+            background-color: #6a0dad; /* Warna ungu */
+        }
+        .btn-menu:hover {
+            background-color: #5a0ca0;
+        }
+        
+        .footer {
+            margin-top: 25px;
+            font-size: 0.8em;
+            color: #aaa;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <img src="https://i.ibb.co/Lp2p1wR/Murita-Crepes-Logo.png" alt="Logo Murita Crepes" class="logo-img">
+            <div class="logo-text">Murita Crepes</div> <p class="tagline">Crepes lezat berkualitas untuk Maniskan Bahagiamu ✨</p>
+        </div>
+
+        <div class="info-card">
+            <h2>Informasi Kontak</h2>
+            <p><strong>Nama:</strong> Syarif Nurokhim</p>
+            <p><strong>Jabatan:</strong> Owner</p>
+            <p><strong>Lokasi:</strong> Halaman barat Pusat Kuliner Malam Pasar Pon, Purwokerto</p>
+            <p><strong>Website:</strong> <a href="https://yubi.id/muritacrepes" target="_blank">yubi.id/muritacrepes</a></p>
+        </div>
+
+        <div class="button-group">
+            <a href="https://heyzine.com/flip-book/38446b8830.html" class="btn btn-menu" target="_blank">Lihat Daftar Menu Digital</a>
+            <a href="https://wa.me/62882008003360" class="btn btn-wa" target="_blank">Hubungi via WhatsApp</a>
+            <a href="https://yubi.id/muritacrepes" class="btn" target="_blank">Kunjungi Website Kami</a>
+            <a href="data:text/vcard;charset=utf-8,BEGIN:VCARD%0AVERSION:3.0%0AN:Nurokhim;Syarif;;;%0AFN:Syarif Nurokhim%0AORG:Murita Crepes%0ATITLE:Owner%0ATEL;TYPE=cell,wa:+62882008003360%0AURL:https://yubi.id/muritacrepes%0AADR;TYPE=work:;;Halaman%20barat%20Pusat%20Kuliner%20Malam%20Pasar%20Pon;Purwokerto;;;%0ANOTE:Crepes%20lezat%20berkualitas%20untuk%20Maniskan%20Bahagiamu%20%E2%9C%A8%0AEND:VCARD" class="btn" download="Syarif_Nurokhim_Murita_Crepes.vcf">Simpan Kontak (VCF)</a>
+        </div>
+        
+        <div class="footer">
+            <p>&copy; 2025 Murita Crepes. Dibuat dengan cinta di Purwokerto.</p>
+        </div>
+    </div>
+
+</body>
+</html>
